@@ -27,6 +27,7 @@ npm run build
 
 ## Security & Licensing
 
+- **Repository:** `jirankurian/jirankurian.in` (personal founder repository)
 - **License:** Apache-2.0 (`LICENSE`)
 - **Security Policy:** NSA CNSA 2.0 Post-Quantum standard (`SECURITY.md`)
 - **Zero-Leak Enforcement:** Automated boundary & secret guard (`.github/workflows/zero-leak-ci.yml`)

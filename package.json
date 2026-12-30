@@ -5,6 +5,13 @@
   "description": "Personal founder & systems-architect portfolio and Innvt ecosystem hub for Jiran Kurian Puliyanmakkal (JP) at jirankurian.in.",
   "license": "Apache-2.0",
   "homepage": "https://jirankurian.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jirankurian/jirankurian.in.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jirankurian/jirankurian.in/issues"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",

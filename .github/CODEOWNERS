@@ -1,0 +1,22 @@
+# Innvt Ecosystem Default Code Ownership
+# Source template: InnvtFoundation/Innvt-GitHub-Governance :: templates/CODEOWNERS
+# Deploy to:       .github/CODEOWNERS in EVERY Innvt repository (OSS and Private)
+#
+# ACCOUNT BOUNDARY RULE:
+# Always use personal Foundation owner handle @jirankurian (or an approved Foundation team).
+# NEVER reference external or corporate handles in any Innvt repository.
+
+# Default owner for all files
+* @jirankurian
+
+# Security, licensing, CI/CD, and release supply-chain paths require explicit owner review
+/.github/ @jirankurian
+/SECURITY.md @jirankurian
+/LICENSE @jirankurian
+/NOTICE @jirankurian
+/THIRD_PARTY_NOTICES.md @jirankurian
+/Directory.Build.props @jirankurian
+/Directory.Packages.props @jirankurian
+/Cargo.toml @jirankurian
+/Cargo.lock @jirankurian
+/scripts/release/ @jirankurian

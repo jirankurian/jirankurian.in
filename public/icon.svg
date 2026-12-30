@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="JP geometric monogram">
+  <defs>
+    <linearGradient id="jk-frame" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0be58" />
+      <stop offset="55%" stop-color="#d8dfee" />
+      <stop offset="100%" stop-color="#9d82ff" />
+    </linearGradient>
+    <linearGradient id="jk-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111624" />
+      <stop offset="100%" stop-color="#07080d" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#jk-bg)" stroke="url(#jk-frame)" stroke-width="3" />
+  <path
+    d="M46 36H56V74C56 85.0457 47.0457 94 36 94H30V84H36C41.5228 84 46 79.5228 46 74V36Z"
+    fill="#f8fafc"
+  />
+  <path
+    d="M68 36H86C96.4934 36 105 44.5066 105 55C105 65.4934 96.4934 74 86 74H78V94H68V36ZM78 46V64H86C90.9706 64 95 59.9706 95 55C95 50.0294 90.9706 46 86 46H78Z"
+    fill="url(#jk-frame)"
+  />
+</svg>
